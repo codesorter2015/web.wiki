@@ -15,3 +15,4 @@ In the 1990s, using a browser to view web pages—and to move from one web page 
 
 # Link rot
 Link rot (or linkrot) is the process by which hyperlinks on individual websites or the Internet in general point to web pages, servers or other resources that have become permanently unavailable.
+http://home.snafu.de/tilman/xenulink.html
